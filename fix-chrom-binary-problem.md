@@ -1,0 +1,1 @@
+[Need to install chrome first](https://www.gregbrisebois.com/posts/chromedriver-in-wsl2/)
